@@ -1,5 +1,11 @@
 # 💫 About Me:
-🚀 Passionate developer focused on AI, DevOps, and web development<br>💡 Enjoy building real-world projects and innovative solutions<br>🤖 Experienced in AI apps, chatbots, and automation tools<br>🌐 Expanding into scalable full-stack web applications<br>🛠️ Skilled in Python, HTML, CSS, JavaScript, and APIs<br>📂 Organized projects using structured DevOps portfolio approach<br>🌱 Continuously learning and working on upcoming projects
+🚀 Passionate developer focused on DevOps and Python development<br>
+🐍 Strong emphasis on building solutions using Python<br>
+⚙️ Exploring DevOps practices like automation, CI/CD, and system workflows<br>
+🤖 Experience in AI applications, chatbots, and intelligent tools<br>
+🌐 Web development as a supporting skill, not the primary focus<br>
+📂 Maintain organized projects through a structured DevOps portfolio<br>
+🌱 Continuously learning, improving, and building impactful projects<br>
 
 
 ## 🌐 Socials:
